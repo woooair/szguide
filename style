@@ -1,0 +1,268 @@
+/* style.css for szguide.com | SZGuide English Shenzhen Guide */
+:root {
+  --primary: #1f5a96;
+  --primary-light: #3478c2;
+  --text: #222222;
+  --text-light: #555555;
+  --bg: #ffffff;
+  --bg-gray: #f4f7fa;
+  --border: #dde3eb;
+  --accent: #e8f1fa;
+  --ads-bg: #f8f9fa;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background-color: var(--bg);
+  line-height: 1.65;
+  font-size: 16px;
+}
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary-light);
+  text-decoration: underline;
+}
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header & Nav */
+.site-header {
+  background: var(--primary);
+  color: white;
+  padding: 18px 0;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap:12px;
+}
+.site-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color:#fff;
+}
+.site-logo:hover {
+  text-decoration: none;
+}
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+.main-nav a {
+  color: #fff;
+  opacity: 0.92;
+}
+.main-nav a:hover {
+  opacity:1;
+  text-decoration: underline;
+}
+
+/* Page Layout: Main + Sidebar */
+.page-wrap {
+  display: grid;
+  grid-template-columns: 72% 26%;
+  gap: 32px;
+  padding:40px 0;
+}
+main h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: var(--primary);
+  line-height:1.3;
+}
+main h2 {
+  font-size:24px;
+  margin: 32px 0 14px;
+}
+main h3 {
+  font-size:20px;
+  margin:24px 0 10px;
+}
+main p {
+  margin-bottom:18px;
+  color: var(--text);
+}
+ul, ol {
+  margin: 0 0 18px 24px;
+}
+
+/* AdSense Ad Block Style — Important: clearly marked */
+.ads-block {
+  background: var(--ads-bg);
+  border: 1px solid var(--border);
+  padding:16px;
+  margin:26px 0;
+  text-align:center;
+}
+.ads-block .ad-label {
+  font-size:12px;
+  color:#777;
+  margin-bottom:8px;
+}
+
+/* Sidebar */
+.sidebar {
+}
+.widget {
+  background: var(--bg-gray);
+  padding:20px;
+  border-radius:6px;
+  margin-bottom:24px;
+}
+.widget h3 {
+  font-size:18px;
+  margin-bottom:12px;
+  border-bottom:1px solid var(--border);
+  padding-bottom:8px;
+}
+.widget ul {
+  list-style:none;
+  margin-left:0;
+}
+.widget li {
+  padding:6px 0;
+  border-bottom:1px dashed #e1e5eb;
+}
+.widget li:last-child {
+  border-bottom:none;
+}
+
+/* Contact Form */
+.contact-form label {
+  display:block;
+  margin:14px 0 5px;
+  font-weight:500;
+}
+.contact-form input,
+.contact-form textarea {
+  width:100%;
+  padding:10px;
+  border:1px solid var(--border);
+  border-radius:4px;
+  font-size:16px;
+}
+.contact-form button {
+  margin-top:16px;
+  padding:11px 24px;
+  background:var(--primary);
+  color:#fff;
+  border:0;
+  border-radius:4px;
+  cursor:pointer;
+  font-size:16px;
+}
+.contact-form button:hover {
+  background:var(--primary-light);
+}
+
+/* Footer */
+.site-footer {
+  background:#1a2b3f;
+  color:#e4e9f0;
+  padding:32px 0;
+  margin-top:20px;
+  font-size:14px;
+}
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:20px;
+}
+.footer-links a {
+  color:#b8c8dc;
+  margin-right:14px;
+}
+.cookie-footer-link {
+  margin-top:12px;
+}
+
+/* Cookie Consent Banner (GDPR built-in, NO CookieYes) */
+.cookie-banner {
+  position:fixed;
+  left:0;
+  right:0;
+  bottom:0;
+  background:#ffffff;
+  border-top:2px solid var(--primary);
+  padding:18px;
+  z-index:9999;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  display:none;
+}
+.cookie-banner.show {
+  display:block;
+}
+.cookie-wrap {
+  max-width:1140px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.cookie-text {
+  flex:1;
+  font-size:14px;
+}
+.cookie-buttons {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.btn-accept {
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  padding:9px 16px;
+  border-radius:4px;
+  cursor:pointer;
+}
+.btn-reject {
+  background:#fff;
+  color:#333;
+  border:1px solid var(--border);
+  padding:9px 16px;
+  border-radius:4px;
+  cursor:pointer;
+}
+.btn-settings {
+  background:var(--accent);
+  color:var(--primary);
+  border:1px solid var(--primary);
+  padding:9px 16px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+/* Mobile Responsive Breakpoint */
+@media(max-width:768px) {
+  .page-wrap {
+    grid-template-columns: 1fr;
+  }
+  .main-nav ul {
+    gap:12px;
+  }
+  main h1 {
+    font-size:26px;
+  }
+  .cookie-wrap {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
