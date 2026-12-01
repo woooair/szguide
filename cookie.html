@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookie Policy | SZGuide - Shenzhen Travel & Expat Guide</title>
+<meta name="description" content="SZGuide Cookie Policy. Details about cookies used on this site including Google AdSense advertising cookies, functional and analytics cookies.">
+<meta name="keywords" content="SZGuide cookie policy, AdSense cookies, Shenzhen guide cookies">
+<link rel="canonical" href="https://szguide.com/cookie.html">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+body{max-width:1024px;margin:0 auto;padding:20px;color:#333;line-height:1.6;background:#fff}
+header{margin-bottom:30px;border-bottom:1px solid #eee;padding-bottom:15px}
+nav a{margin-right:18px;color:#0066cc;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1{font-size:28px;margin:20px 0}
+h2{font-size:20px;margin:25px 0 10px}
+p{margin-bottom:14px}
+ul{margin:10px 0 14px 24px}
+footer{margin-top:50px;padding-top:20px;border-top:1px solid #eee;font-size:14px;color:#666}
+footer a{color:#0066cc;text-decoration:none;margin-right:12px}
+.cookie-notice{position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:999}
+.cookie-notice button{padding:8px 14px;border:none;border-radius:4px;cursor:pointer}
+.btn-accept{background:#28a745;color:#fff}
+.btn-reject{background:#666;color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about.html">About Us</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/cookie.html">Cookie Policy</a>
+  </nav>
+</header>
+
+<main>
+<h1>Cookie Policy</h1>
+<p>Last updated: December 1, 2026</p>
+<p>This Cookie Policy for SZGuide explains what cookies are, which cookies we use on https://szguide.com, and your options to control cookie preferences.</p>
+
+<h2>1. What Are Cookies?</h2>
+<p>Cookies are small text files stored on your device when you visit a website. Cookies help websites remember your preferences, analyze traffic and deliver relevant advertisements.</p>
+
+<h2>2. Types of Cookies We Use</h2>
+<ul>
+<li><strong>Strictly Necessary Cookies:</strong> Required for basic site functions, cannot be disabled. Used to save your cookie consent choice.</li>
+<li><strong>Analytics Cookies:</strong> Collect anonymous visitor statistics to help us improve our Shenzhen travel and expat guides.</li>
+<li><strong>Advertising Cookies (Google AdSense):</strong> Placed by Google to serve personalized ads based on your browsing habits. These are non-essential cookies and you may reject them.</li>
+</ul>
+
+<h2>3. Google AdSense Cookies</h2>
+<p>We run Google AdSense advertisements. Google uses cookies to show ads relevant to you. When you reject advertising cookies, only non-personalized ads may be displayed, or advertising scripts will not load.</p>
+<p>You can manage Google ad preferences at: <a href="https://adssettings.google.com" target="_blank">https://adssettings.google.com</a></p>
+
+<h2>4. How To Control or Delete Cookies</h2>
+<ul>
+<li>Use our cookie banner on the bottom of every page to accept or reject non-essential cookies.</li>
+<li>You can clear cookies via your browser settings (Chrome, Safari, Firefox, Edge).</li>
+<li>Blocking cookies may affect some features of the website.</li>
+</ul>
+
+<h2>5. Third-Party Cookies</h2>
+<p>Third-party services such as Google set their own cookies. We do not have full access or control over these third-party cookies. Please refer to Google’s privacy and cookie policies for more information.</p>
+
+<h2>6. Changes</h2>
+<p>We may update this Cookie Policy. Any changes will be published on this page.</p>
+
+<h2>7. Contact</h2>
+<p>For cookie related questions: your-email@szguide.com</p>
+</main>
+
+<footer>
+  <a href="/">Home</a>
+  <a href="/about.html">About</a>
+  <a href="/contact.html">Contact</a>
+  <a href="/privacy.html">Privacy Policy</a>
+  <a href="/cookie.html">Cookie Policy</a>
+  <p>&copy; 2026 SZGuide. All rights reserved.</p>
+</footer>
+
+<div class="cookie-notice" id="cookieBanner">
+  <span>This site uses cookies including Google AdSense advertising cookies. You may accept or reject non-essential cookies.</span>
+  <button class="btn-accept" onclick="acceptCookies()">Accept All</button>
+  <button class="btn-reject" onclick="rejectCookies()">Reject Non-Essential</button>
+  <a href="/cookie.html" style="color:#fff;text-decoration:underline">Learn More</a>
+</div>
+<script>
+function acceptCookies(){
+  localStorage.setItem("cookieConsent","accept");
+  document.getElementById("cookieBanner").style.display="none";
+}
+function rejectCookies(){
+  localStorage.setItem("cookieConsent","reject");
+  document.getElementById("cookieBanner").style.display="none";
+}
+if(localStorage.getItem("cookieConsent")){
+  document.getElementById("cookieBanner").style.display="none";
+}
+</script>
+</body>
+</html>
