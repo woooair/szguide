@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Szguide | Send Us Your Questions About Shenzhen</title>
+<meta name="description" content="Contact form for questions, suggestions and business inquiries for the Shenzhen Guide website.">
+<link rel="canonical" href="https://szguide.com/contact.html">
+<link rel="stylesheet" href="style.css">
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {ad_storage: 'denied',ad_user_data: 'denied',ad_personalization: 'denied',analytics_storage: 'denied',wait_for_update: 500});
+</script>
+</head>
+<body>
+<div class="cookie-banner" id="cookieBanner">
+  <div class="cookie-wrap">
+    <div>We use cookies including Google AdSense for personalized ads and analytics. By accepting, you agree to our <a href="privacy.html">Privacy Policy</a>.</div>
+    <div class="cookie-buttons">
+      <button class="btn-accept" onclick="acceptCookies()">Accept</button>
+      <button class="btn-reject" onclick="rejectCookies()">Reject non-essential</button>
+    </div>
+  </div>
+</div>
+<header>
+  <div class="container">
+    <div class="logo"><a href="index.html">Szguide</a></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="transport.html">Transport</a></li>
+        <li><a href="housing.html">Housing</a></li>
+        <li><a href="food-dining.html">Food & Dining</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="practical.html">Practical Info</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <div class="grid-row">
+    <div>
+      <div class="article-box">
+        <h1>Contact Szguide</h1>
+        <div class="ad-space">Ad Slot - Top</div>
+        <p>If you have suggestions, corrections, or general questions about Shenzhen content, you can send us a message. We will reply when possible.</p>
+        <form>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" required>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" required>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" required></textarea>
+          </div>
+          <button type="submit">Send Message</button>
+        </form>
+        <p style="margin-top:16px;font-size:14px;">Note: This form is static demo. To receive emails, you need to add form backend service (Formspree, Netlify Forms etc.)</p>
+        <div class="ad-space">Ad Slot - Bottom</div>
+      </div>
+    </div>
+    <div>
+      <div class="article-box">
+        <h2>Important Note</h2>
+        <p>We cannot provide visa service, rental agency service or legal consultation.</p>
+        <div class="ad-space ad-space-sidebar">Sidebar Ad Slot</div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="container">
+    <p>&copy; 2026 Szguide. All rights reserved.</p>
+    <p><a href="privacy.html">Privacy Policy</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a></p>
+  </div>
+</footer>
+<script>
+const banner = document.getElementById('cookieBanner');
+const saved = localStorage.getItem('szguide_cookie_consent');
+if(!saved){banner.style.display='block';}
+function acceptCookies(){
+  localStorage.setItem('szguide_cookie_consent','accept');
+  gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});
+  banner.style.display='none';
+  // var adScript=document.createElement('script');
+  // adScript.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX";
+  // adScript.crossOrigin="anonymous";
+  // document.head.appendChild(adScript);
+}
+function rejectCookies(){
+  localStorage.setItem('szguide_cookie_consent','reject');
+  gtag('consent','update',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+  banner.style.display='none';
+}
+</script>
+</body>
+</html>
